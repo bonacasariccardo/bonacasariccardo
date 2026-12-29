@@ -2,6 +2,8 @@
 
 **Senior IT Specialist**
 
+### *From Z80 to AI*
+
 IT professional with approximately 40 years of experience across multiple technology domains, from low-level programming and software development to system architecture, database technologies, IT infrastructure, automation and application security.
 
 ## Technical interests
